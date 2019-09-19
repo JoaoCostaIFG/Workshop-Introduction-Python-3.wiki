@@ -3,11 +3,11 @@
 ## Contents
 - [Interpreter](Interpreter)
 - [Variables](Variables)
-- [Data Types](Data Types)
-- [Flow Control](Flow Control)
-- [Data Structures](Data Structures)
+- [Data Types](Data-Types)
+- [Flow Control](Flow-Control)
+- [Data Structures](Data-Structures)
 - [Functions](Functions)
-- [Comprehensions and Generators](Comprehensions and Generators)
+- [Comprehensions and Generators](Comprehensions-and-Generators)
 - [Modules](Modules)
 
 ## Recommended IDEs
