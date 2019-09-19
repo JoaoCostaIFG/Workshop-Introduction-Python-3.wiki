@@ -3,12 +3,12 @@
 ## Contents
 - [Interpreter](Interpreter)
 - [Variables](Variables)
-- [Data Types](wiki/)
-- [Flow Control](wiki/)
-- [Data Structures](wiki/)
-- [Functions](wiki/)
-- [Comprehensions and Generators](wiki/)
-- [Modules](wiki/)
+- [Data Types](Data Types)
+- [Flow Control](Flow Control)
+- [Data Structures](Data Structures)
+- [Functions](Functions)
+- [Comprehensions and Generators](Comprehensions and Generators)
+- [Modules](Modules)
 
 ## Recommended IDEs
 - [Spyder/Anaconda](https://www.anaconda.com/distribution/): Installs python and various modules for you, recommended for an easier setup.
