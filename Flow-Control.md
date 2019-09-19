@@ -1,10 +1,10 @@
 # 1. Intro
-	Up until now, all the code we've written was executed in top-down order. Sometimes it's necessary to change the way a program flow, for example, making a program that can decide weather or not to run a piece of code.
-	In Python, we have 3 flow control structures: if, for and while.
+Up until now, all the code we've written was executed in top-down order. Sometimes it's necessary to change the way a program flow, for example, making a program that can decide weather or not to run a piece of code.
+In Python, we have 3 flow control structures: if, for and while.
 
 
 # 2. If
-	If statements are Python's decision making structure. The decisions are made by checking the truth value of a condition. The blocks of code that are inside an If structure are only run if the condition is True.
+If statements are Python's decision making structure. The decisions are made by checking the truth value of a condition. The blocks of code that are inside an If structure are only run if the condition is True.
 
 	If Cheat Table
 
