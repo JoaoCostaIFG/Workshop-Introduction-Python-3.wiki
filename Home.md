@@ -1,8 +1,8 @@
 # Workshop: Introduction to Python 3
 
 ## Contents
-- [Interpreter](wiki/)
-- [Variables](wiki/)
+- [Interpreter](Interpreter)
+- [Variables](Variables)
 - [Data Types](wiki/)
 - [Flow Control](wiki/)
 - [Data Structures](wiki/)
