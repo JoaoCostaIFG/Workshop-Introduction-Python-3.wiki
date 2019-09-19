@@ -9,3 +9,12 @@ Type "help", "copyright", "credits" or "license" for more information.
 Hello World
 >>>
 ```
+If you need multiple lines of code at once (for example an if statement) you simply enter a new line and continue writing (the prompt symbol will change from *>>>* to *...*).
+```
+>>> if 1 == 1:
+...     print("True")
+...
+True
+>>>
+```
+We highly encourage you to try the REPL, as it provides an easy and quick way to try new things without having to write and run the code from a file.
