@@ -1,7 +1,3 @@
----
-title:  'Flow Control'
-author: '123'
-...
 # Intro
   
 Up until now, all the code we've written was executed in top-down order. Sometimes it's necessary to change the way a program flow, for example, making a program that can decide weather or not to run a piece of code.
@@ -20,32 +16,20 @@ In Python, we have 3 flow control structures:
   
 ```
 - If Cheat Table
-
-|----------|--------------------------|
-| Operator | Meaning                  |
-|==========+==========================|
-| ==       | equality test            |
-|----------+--------------------------|
-| !=       | inequality test          |
-|----------+--------------------------|
-| >        | greater than             |
-|----------+--------------------------|
-| <        | less than                |
-|----------+--------------------------|
-| >=       | greater than or equal to |
-|----------+--------------------------|
-| <=       | less than or equal to    |
-|----------+--------------------------|
-| and      | logical and              |
-|----------+--------------------------|
-| or       | logical or               |
-|----------+--------------------------|
-| not      | logical not              |
-|----------+--------------------------|
-| True     | logical true             |
-|----------+--------------------------|
-| False    | logical false            |
-|----------+--------------------------|
+  
+Operator | Meaning
+------------ | -------------
+== | equality test
+!= | inequality test
+> | greater than
+< | less than
+>= | greater than or equal to
+<= | less than or equal to
+and | logical and
+or | logical or
+not | logical not
+True | logical true
+False | logical false
 ```
   
 Usually If structures are followed by an optional Else clause. The code inside the Else clause is only ran if the condition in its corresponding If structure was False.
