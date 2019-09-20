@@ -6,6 +6,7 @@
 - [Data Types](Data-Types)
 - [Flow Control](Flow-Control)
 - [Data Structures](Data-Structures)
+- [Iterators](Iterators)
 - [Functions](Functions)
 - [Comprehensions and Generators](Comprehensions-and-Generators)
 - [Modules](Modules)
