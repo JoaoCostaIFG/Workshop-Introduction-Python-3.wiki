@@ -1,15 +1,15 @@
 # Workshop: Introduction to Python 3
 
 ## Contents
-- [Interpreter](Interpreter)
-- [Variables](Variables)
-- [Data Types](Data-Types)
-- [Flow Control](Flow-Control)
-- [Data Structures](Data-Structures)
-- [Iterators](Iterators)
-- [Functions](Functions)
-- [Comprehensions and Generators](Comprehensions-and-Generators)
-- [Modules](Modules)
+1. [Interpreter](Interpreter)
+1. [Variables](Variables)
+1. [Data Types](Data-Types)
+1. [Flow Control](Flow-Control)
+1. [Data Structures](Data-Structures)
+1. [Iterators](Iterators)
+1. [Functions](Functions)
+1. [Comprehensions and Generators](Comprehensions-and-Generators)
+1. [Modules](Modules)
 
 ## Recommended IDEs
 - [Spyder/Anaconda](https://www.anaconda.com/distribution/): Installs python and various modules for you, recommended for an easier setup.
