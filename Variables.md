@@ -1,7 +1,10 @@
 # Variables as Objects
 In Python all variables point to objects. These objects have 3 components: id, value and type.  
-For example, when we execute this line `name = "IEEE"`, internally python creates a new object with a unique id,  value of "IEEE" and type of Type:String. The variable `name` will be pointing to that object.  
-As all variables point to an object, their type can be reassigned. By atrributing our name variable to a number `name = 420`, python will create a new object with a new ID, value of 420 and type of Type:Integer.
+For example, when we execute this line `foo = 420`, internally python creates a new object with a unique id,  value of 420 and type of Type:Integer. The variable `foo` will be pointing to that object.  
+As all variables point to an object, their type can be reassigned. By atrributing our variable to a string `foo = "IEEE`, python will create a new object with a new ID, value of "IEEE" and type of Type:String.  
+
+
+To summarize, a variable's type is 
 
 # Garbage Collection
 The explanation for the reassigned objects being deleted is that every object has a reference count, the number of times it is referenced. This number is always positive and once it reaches zero, the garbage collector is called to free the memory used by that object, efectively making it disappear. If you ever wish to know this reference count use the following code:
