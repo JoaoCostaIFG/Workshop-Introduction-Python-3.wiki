@@ -30,8 +30,8 @@ Please note that, as the documentation says, the reference count returned is gen
 
 #### Sections
 <p style="text-align:left;">
-    [<< Interpreter](Interpreter)
+    [<< Interpreter](wiki/Interpreter)
     <span style="float:right;">
-        [Data Types >>](Data-Types)
+        [Data Types >>](wiki/Data-Types)
     </span>
 </p>
