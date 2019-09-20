@@ -182,3 +182,6 @@ else:
 	print("Better luck next time.")
 ```
 
+#### Sections
+Previous: [Data-Types](wiki/Data-Types)  
+Next: [Data Structures](wiki/Data-Structures)
