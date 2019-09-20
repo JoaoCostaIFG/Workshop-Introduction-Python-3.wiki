@@ -1,6 +1,6 @@
 ## Intro
   
-Up until now, all the code we've written was executed in top-down order. Sometimes it's necessary to change the way a program flow, for example, making a program that can decide weather or not to run a piece of code.
+Up until now, all the code we've written was executed in top-down order. Sometimes it's necessary to change the way a program flows, for example, making a program that can decide weather or not to run a piece of code.
 
 In Python, we have 3 flow control structures:  
 1. [If statement](#if)  
@@ -44,7 +44,7 @@ In Python, we have 3 flow control structures:
 |----------+--------------------------|
 ```
   
-Usually If structures are followed by an optional Else clause. The code inside the Else clause is only ran if the condition in its corresponding If structure was False.
+Usually If structures are followed by an optional Else clause. The code inside the Else clause is only run if the condition in its corresponding If structure was False.
   
 ```python
 #!/bin/python
@@ -113,10 +113,10 @@ else:
 The for loop is one of the two loops available in Python. We use this loop when we want to repeat a code block a known, finite, number of times.  
 The for loop makes heavy use of the range object.
 
-- A range is defined as follows: range(start, [end, [step]]).
+- A range is defined as follows: `range(start, [end, [step]])`.
 - The interval is closed on the left side and open on the right side [start, end).
 - The step parameter is optional and by default is 1.
-- We can also create range objects with only 1 parameter: range(3). These are the same as: range(0, 3).
+- We can also create range objects with only 1 parameter: `range(3)`. These are the same as: `range(0, 3)`.
   
 ```python
 #!/bin/python
