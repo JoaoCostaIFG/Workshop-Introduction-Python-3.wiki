@@ -24,5 +24,5 @@ To exit the REPL type `quit()`. Certain OS specific keybinds also work, in windo
 We highly encourage you to try the REPL, as it provides an easy and quick way to try new things without having to write and run the code from a file.
 
 #### Sections
-Previous: [Home](wiki/Home)  
-Next: [Variables](wiki/Variables)
+Previous: [Home](Home)  
+Next: [Variables](Variables)
