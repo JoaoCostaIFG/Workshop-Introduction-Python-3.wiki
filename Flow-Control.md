@@ -176,5 +176,5 @@ else:
 ```
 
 #### Sections
-Previous: [Data Types](wiki/Data-Types)  
-Next: [Data Structures](wiki/Data-Structures)
+Previous: [Data Types](Data-Types)  
+Next: [Data Structures](Data-Structures)

@@ -10,13 +10,6 @@ As all variables point to an object, their type can be reassigned. By atrributin
 
 To summarize, the type of a variable is only attached to the object it points to. This allows you to change its type whenever you want/need to. As the variables are light (they only point to the object), reusing the same variable for different types doesn't result in a significant memory improvement. However, this can lead to confusing code, so it's good practice to keep the types of your variables consistent.
 
-## Scope
-
-
-- Local scope - Variables that are defined inside of functions.
-- Global scope - Variables that are defined at the global level.
-- Built-in scope - Variables that are predefined in Python.
-
 ## Garbage Collection
 
 The explanation for the reassigned objects being deleted is that every object has a reference count, the number of times it is referenced. This number is always positive and once it reaches zero, the garbage collector is called to free the memory used by that object, efectively making it disappear. If you ever wish to know this reference count use the following code:
@@ -26,8 +19,10 @@ The explanation for the reassigned objects being deleted is that every object ha
 >>> sys.getrefcount(name)
 2
 ```
-Please note that, as the documentation says, the reference count returned is generally one higher than you might expect, because it includes the (temporary) reference as an argument to getrefcount().  
+Please note that, as the documentation says, the reference count returned is generally one higher than you might expect, because it includes the (temporary) reference as an argument to getrefcount().
+
+When a local
 
 #### Sections
-Previous: [Interpreter](wiki/Interpreter)  
-Next: [Data Types](wiki/Data-Types)
+Previous: [Interpreter](Interpreter)  
+Next: [Data Types](Data-Types)
