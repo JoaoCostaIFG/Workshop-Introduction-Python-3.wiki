@@ -29,5 +29,5 @@ The explanation for the reassigned objects being deleted is that every object ha
 Please note that, as the documentation says, the reference count returned is generally one higher than you might expect, because it includes the (temporary) reference as an argument to getrefcount().  
 
 #### Sections
-Previous: [Interpreter](wiki/Interpreter)  
-Next: [Data Types](wiki/Data-Types)
+Previous: [Interpreter](Interpreter)  
+Next: [Data Types](Data-Types)
