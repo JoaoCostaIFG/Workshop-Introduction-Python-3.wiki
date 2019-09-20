@@ -3,7 +3,7 @@ In Python all variables point to objects. These objects have 3 components: id, v
 For example, when we execute this line `foo = 420`, internally python creates a new object with a unique id,  value of 420 and type of Type:Integer. The variable `foo` will be pointing to that object.  
 As all variables point to an object, their type can be reassigned. By atrributing our variable to a string `foo = "IEEE`, python will create a new object with a new ID, value of "IEEE" and type of Type:String. 
  
-![Relationship between variables and objects](images/variables-objects.png)
+<img src="images/variables-objects.png" alt="Relationship between variables and objects" height="200px" width="auto">
 
 To summarize, a variable's type is 
 
