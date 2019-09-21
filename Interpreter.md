@@ -76,14 +76,14 @@ To use it simply include `include pdb; pdb.set_trace()`. In Python, semi-colons 
 
 A table with useful pdb commands:
 | Command           | Purpose |
-|-------------------|-------------------|
-| h, help           | List the commands available|
-| n, next           | Execute the next line|
-| c, cont, continue | Continue executioin until a breakpoint is hit|
-| w, where, bt      | Print a stack trace showing where execution is|
-| u, up             | Pop up a level in the stack|
-| d, down           | Push down a level in the stack|
-| l, list           | List source code around current line|
+|:-|:-|
+| h, help           | List the commands available |
+| n, next           | Execute the next line |
+| c, cont, continue | Continue executioin until a breakpoint is hit |
+| w, where, bt      | Print a stack trace showing where execution is |
+| u, up             | Pop up a level in the stack |
+| d, down           | Push down a level in the stack |
+| l, list           | List source code around current line |
 
 #### Sections
 
