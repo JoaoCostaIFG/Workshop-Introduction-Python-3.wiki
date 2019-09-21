@@ -1,5 +1,5 @@
 ## Intro
-Variables have already proven to be extremely useful in many situations but sometimes they are not enough. We'll now talk about Python's standard data structures and show how/why they can be useful in many situations.
+Variables have already shown to be extremely useful in many situations but sometimes they are not enough. We'll now talk about Python's standard data structures and show how/why they can be useful in many situations.
 
 In Python, we have 4 standard data structures:  
 1. [Lists](#lists)  
@@ -23,7 +23,7 @@ In Python, we have 4 standard data structures:
 #### Example
 
 ```python
-# Create a list with the items 1, 2
+# Declare a list with the items 1, 2
 alist = [1, 2]
 print("Our list:", alist)
 
@@ -84,12 +84,15 @@ Methods that only modify the **List** have return value **None**. This is a desi
 alist = [1, 2, 3, 4, 5, 6, 7, 8]
 print("Our list:", alist)
 
+# Remove 1 element
 del alist[1]
 print("Our list:", alist)
 
+# Remove a slice
 del alist[0:3]
 print("Our list:", alist)
 
+# Remove all elements (same as alist.clear())
 del alist[:]
 print("Our list:", alist)
 ```
@@ -108,7 +111,7 @@ print("Our list:", alist)
 #### Example
 
 ```python
-# The paratheses are not mandatory in most situations but we recommend their use either way
+# The paratheses are not mandatory in most declarations but we recommend their use either way
 atuple = (1, 2, 'hey', 4.2, 0)
 
 # Print the whole tuple
@@ -138,10 +141,10 @@ print("Our ctuple:", ctuple)
 Sometimes, we may find ourselves in need of creating a **Tuple** with 1 or 0 elements. To do this, we need to use a slightly more confusing syntax.
 
 ```python
-# Create an empty tuple
+# Declare an empty tuple
 emptytuple = ()
 
-# Create a tuple with only 1 element
+# Declare a tuple with only 1 element
 singletuple = (1, )  # Notice the trailing comma
 
 print("Our tuples:", emptytuple, singletuple)
@@ -173,3 +176,95 @@ Mathematical operations like union, intersection, difference, and symmetric diff
 - To create a **Set**, we can use curly braces or the `set()` function. We should note that we can't do: `emptyset = {}` in order to create an empty set, as this would create an empty **[Dictionary](#dictionaries)**. To create an empty **Set**, we use: `emptyset = set()`.  
 - The `set()` function can also be used to cast an iterable to the **Set** type: `aset = set(iterable)`.  
 
+```python
+# Declare a set
+aset = {"yum", "sweet", "potato", "yum"}
+# Equivalent to aset = set(['yum', 'sweet', 'potato'])
+print("Our set:", aset)
+
+# Check membership
+# This in keyword will be discussed in detail in the chapter about iterables
+# For now, we just need to know that it checks if "yum" is equal to at least 1 of the elements of aset
+if "yum" in aset:
+    print(True)
+
+else:
+    print(False)
+
+if "Iargo" in aset:
+    print(True)
+
+else:
+    print(False)
+
+
+# Crating sets from an iterable (string)
+x = set("comparable")
+y = set("complementary")
+
+# Unique letters
+print("Unique letters in x:", x)
+print("Unique letters in y:", y)
+
+# Difference
+print("Letters in x but nor in y:", x - y)
+
+# Union (Or)
+print("Letters in x, y or both", x | y)
+
+# Intersection (And)
+print("Letter in both x and y", x & y)
+
+# Symmetric difference (Xor)
+print("Letters in x or y but not in both", x ^ y)
+```
+
+
+## Dictionaries
+
+**Dictionaries** are the last standard data structure we're gonna talk about in **Python**. It's usual for this to be called 'associative memories' or 'associative arrays' in other languages.  
+The biggest difference between a sequence data type, like **[Lists](#lists)** or **[Tuples](#tuples)**, which are indexed by a range of integers, and **Dictionaries** is that Dictionaries are indexed by **keys**.  
+- **Keys** can be of any **immutable** type. **Strings** and **numbers** can always be keys.  
+- **[Tuples](#tuples)** can be used as **keys** if they only contain strings, numbers or **[Tuples](#tuples)**. If a **[Tuples](#tuples)** contains any mutable object, either directly or indirectly, it can't be used as a **key**.  
+
+**Dictionaries** store **key:value** pairs. We can't have duplicated **keys** but we can have 2 different **keys** associated with the same **value**.  
+**Dictionaries** can be declared using {} or using the dict() function (by casting a nest iterable).  
+
+```python
+# Examples a dictionary declaration that associates names with age
+# Equivalent to ages = dict([[Carlos, 12], [Vilas, 19], [Tiago, 5]])
+# Or, since the keys are all simple strings, ages = dict(Carlos=12, Vilas=19, Tiago=5)
+ages = {"Carlos": 12, "Vilas": 19, "Tiago": 5}
+print("Our dict:", ages)
+
+# Print a single element
+print("Tiago's age:", ages["Tiago"])
+
+# We can add any key:value pair to dictionary at any time
+ages[432.5] = "oops"
+print("Our dict:", ages)
+
+# The list() funtion will return a list of the keys in the dictionary in insertion order
+print("Our list:", list(ages))
+
+# A dictionary is also an iterable (will be discussed in the iterable chapter)
+if "Carlos" in ages:
+    print(True)
+
+else:
+    print(False)
+
+# The next commented line results in an order because we can't access non-existant keys
+# print(ages["123"])
+
+# If we store a key that's already in use, the previous value of that key is dropped
+ages["Carlos"] = 11
+print("Our dict:", ages)
+
+# We can use the del keyword with dictionaries
+del ages["Vilas"]
+print("Our dict:", ages)
+```
+
+Previous: [Flow Control](Flow-Control)  
+Next: [Iterables](Iterables)  
