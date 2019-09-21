@@ -14,6 +14,7 @@ In Python, we have 4 standard data structures:
 - The **items** are indexed by an integer starting on 0.  
 - In Python, the **items** are also be indexed by a negative integer that starts in -1 on the last item of the **List**.  
 - **Lists** usually contain only **items** of the same type (this type can be **List** so we can have nested **Lists**).  
+- You can cast iterable objects to the **List** type using: `alist = list(iterable)`
 
 <p align="center">
    <img src="http://www.nltk.org/images/string-slicing.png" alt="list indexing (Bird, Steven, Edward Loper and Ewan Klein (2009), Natural Language Processing with Python. O’Reilly Media Inc.)" width="auto" height="200px"/>
@@ -102,6 +103,9 @@ print("Our list:", alist)
 - **Tuples** can be nested.  
 - If a **Tuple** contains an **mutable** object, we can still change the objects value which in turn 'change' the **Tuple**.  
 - It is not possible to assign to any of the individual items of a tuple. The assignment is made during the declaration of the **Tuple**.  
+- You can cast iterable objects to the **Tuple** type using: `atuple = tuple(iterable)`
+
+#### Example
 
 ```python
 # The paratheses are not mandatory in most situations but we recommend their use either way
@@ -129,6 +133,8 @@ ctuple[0][0] = 3
 print("Our ctuple:", ctuple)
 ```
 
+#### Special Tuples
+
 Sometimes, we may find ourselves in need of creating a **Tuple** with 1 or 0 elements. To do this, we need to use a slightly more confusing syntax.
 
 ```python
@@ -144,6 +150,8 @@ print("emptytuple's len:", len(emptytuple))
 print("singletuple:", len(singletuple))
 ```
 
+#### Sequence Unpacking
+
 We can use **Tuples** to pack/unpack sequences. Sequence unpacking requires us to give the same number of variables on the left side of the equal sign as elements inside the **Tuple**.
 
 ```python
@@ -156,4 +164,12 @@ print("Our tuple", atuple)
 print("Our varibles:", x, y, z)
 ```
 
+
+## Sets
+
+**Sets** are **unordered** collections of elements with **no duplicates**. Basic uses include membership testing and eliminating duplicate entries.  
+Mathematical operations like union, intersection, difference, and symmetric difference.  
+- **Sets'** elements aren't indexed and we can't rely on them being in any specific order.  
+- To create a **Set**, we can use curly braces or the `set()` function. We should note that we can't do: `emptyset = {}` in order to create an empty set, as this would create an empty **[Dictionary](#dictionaries)**. To create an empty **Set**, we use: `emptyset = set()`.  
+- The `set()` function can also be used to cast an iterable to the **Set** type: `aset = set(iterable)`.  
 
