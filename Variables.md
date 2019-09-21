@@ -23,7 +23,7 @@ Please note that, as the documentation says, the reference count returned is gen
 
 ## Variable Naming
 
-Python enforces that a *variable should never have the name of a keyword*, doing so will result in a syntax error:
+Python enforces that a *variable should never have the name of a keyword or start with numbers*, doing so will result in a syntax error:
 ```
 >>> if = "if"
   File "<stdin>", line 1
@@ -40,11 +40,9 @@ SyntaxError: invalid syntax
 ['False', 'None', 'True', 'and', 'as', 'assert', 'async', 'await', 'break', 'class', 'continue', 'def', 'del', 'elif', 'else', 'except', 'finally', 'for', 'from', 'global', 'if', 'import', 'in', 'is', 'lambda', 'nonlocal', 'not', 'or', 'pass', 'raise', 'return', 'try', 'while', 'with', 'yield']
 ```
 
-Other naming conventions are not mandatory, but are considered good practice:
-
-- Not start with numbers
-- Either separate words with underscores (big_variable) or separate words with capital letters (bigVariable). Use only onw throughout your code
-- Not override built-ins
+Other naming conventions that are not mandatory, but are considered good practice:
+- Separate words in variable names either with underscores (big_variable) or with capital letters (bigVariable). Use only one of these throughout your code.
+- Don't override built-ins.
 
 Although built-in words could be used for a variable, doing this will not allow you to access them again and is considered a bad practice. The only way to use that built-in word again is through the `__builtins__` module.  
 Some of these words can be used in accident, such as dict, id, list, min, max or str.
