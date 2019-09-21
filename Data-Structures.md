@@ -10,10 +10,10 @@ In Python, we have 4 standard data structures:
 
 ## Lists
 
-Lists are the most commonly used data structure in Python. A List is an ordered, mutable sequence of elements. Each element inside a list is called an item.  
-- The items are indexed by an integer starting on 0.  
-- In Python, the items are also be indexed by a negative integer that starts in -1 on the last element of the list.  
-- We use Lists with items of the same type.  
+**Lists** are one of/the most commonly used data structure in Python. A **List** is an **ordered**, **mutable** sequence of elements. Each element inside a **List** is called an **item**.  
+- The **items** are indexed by an integer starting on 0.  
+- In Python, the **items** are also be indexed by a negative integer that starts in -1 on the last item of the **List**.  
+- **Lists** usually contain only **items** of the same type (this type can be **List** so we can have nested **Lists**).  
 
 <p align="center">
    <img src="http://www.nltk.org/images/string-slicing.png" alt="list indexing (Bird, Steven, Edward Loper and Ewan Klein (2009), Natural Language Processing with Python. O’Reilly Media Inc.)" width="auto" height="200px"/>
@@ -70,13 +70,14 @@ blist.clear()
 print("Our list:", blist)
 ```
 
-As you might as noticed, methods that only modify the list have return value **None**. This is a design principle for all mutable data structures in Python.
+As you might as noticed, **Strings** and **Lists** have many common properties, like indexing and slicing operations. The are both examples of sequence data types.  
+Methods that only modify the **List** have return value **None**. This is a design principle for all **mutable** data structures in **Python**.  
 
 #### The del statement
 
-- We can use the **del** statement to remove an item from a list given its index.
-- The **del** statement differs from the **pop()** method because it doesn't return a value.
-- The **del** statement can also be used to remove **slices** of items from a list (including clearing the whole list).
+- We can use the **del** statement to remove an item from a list given its index.  
+- The **del** statement differs from the **pop()** method because it doesn't return a value.  
+- The **del** statement can also be used to remove **slices** of items from a list (including clearing the whole list).  
 
 ```python
 alist = [1, 2, 3, 4, 5, 6, 7, 8]
@@ -91,6 +92,68 @@ print("Our list:", alist)
 del alist[:]
 print("Our list:", alist)
 ```
+
+
 ## Tuples
+
+**Tuples** are another of **Python's** standard sequence data types. They are an **ordered**, **immutable** data structure.  
+- The indexing starts at 0.  
+- **Tuples** can, and usually, contain elements of any type and of different types (heterogeneous elements).  
+- **Tuples** can be nested.  
+- If a **Tuple** contains an **mutable** object, we can still change the objects value which in turn 'change' the **Tuple**.  
+- It is not possible to assign to any of the individual items of a tuple. The assignment is made during the declaration of the **Tuple**.  
+
+```python
+# The paratheses are not mandatory in most situations but we recommend their use either way
+atuple = (1, 2, 'hey', 4.2, 0)
+
+# Print the whole tuple
+print("Our tuple:", atuple)
+
+# Elements are indexed
+print("1st element of out tuple", atuple[0])
+
+# Nested tuples
+btuple = ("a", atuple, 96, atuple)
+print("Our nested tuple:", btuple)
+
+# Since tuples are immutable, this next commented line results in an error
+# atuple[1] = 3
+
+# But they can contain mutable objects
+alist = [1, 2, 3]
+ctuple = (alist, 4, 5)
+print("Our ctuple:", ctuple)
+
+ctuple[0][0] = 3
+print("Our ctuple:", ctuple)
+```
+
+Sometimes, we may find ourselves in need of creating a **Tuple** with 1 or 0 elements. To do this, we need to use a slightly more confusing syntax.
+
+```python
+# Create an empty tuple
+emptytuple = ()
+
+# Create a tuple with only 1 element
+singletuple = (1, )  # Notice the trailing comma
+
+print("Our tuples:", emptytuple, singletuple)
+
+print("emptytuple's len:", len(emptytuple))
+print("singletuple:", len(singletuple))
+```
+
+We can use **Tuples** to pack/unpack sequences. Sequence unpacking requires us to give the same number of variables on the left side of the equal sign as elements inside the **Tuple**.
+
+```python
+# Tuple packing
+atuple = (1, "hey", 123412.32)
+print("Our tuple", atuple)
+
+# Sequence unpacking (paretheses are also optional here)
+(x, y, z) = atuple
+print("Our varibles:", x, y, z)
+```
 
 
