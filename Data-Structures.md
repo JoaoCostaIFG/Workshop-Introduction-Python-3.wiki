@@ -266,5 +266,7 @@ del ages["Vilas"]
 print("Our dict:", ages)
 ```
 
+#### Sections
+
 Previous: [Flow Control](Flow-Control)  
 Next: [Iterables](Iterables)  
