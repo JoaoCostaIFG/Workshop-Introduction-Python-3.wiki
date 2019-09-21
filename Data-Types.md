@@ -342,5 +342,5 @@ descriptions are either adapted or copied from the official python documentation
 
 #### Sections ####
 
-Previous: [Variables](Variables)
+Previous: [Variables](Variables)  
 Next: [Flow Control](Flow-Control)
