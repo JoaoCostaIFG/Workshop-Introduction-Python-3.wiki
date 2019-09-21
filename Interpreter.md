@@ -75,6 +75,7 @@ To use it simply include `include pdb; pdb.set_trace()`. In Python, semi-colons 
 
 
 A table with useful pdb commands:
+
 | Command           | Purpose |
 |:-|:-|
 | h, help           | List the commands available |
