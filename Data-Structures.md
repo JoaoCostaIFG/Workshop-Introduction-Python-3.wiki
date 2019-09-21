@@ -19,9 +19,9 @@ Lists are the most commonly used data structure in Python. A List is an ordered,
    <img src="http://www.nltk.org/images/string-slicing.png" alt="list indexing (Bird, Steven, Edward Loper and Ewan Klein (2009), Natural Language Processing with Python. O’Reilly Media Inc.)" width="auto" height="200px"/>
 </p>
 
-```python
-#!/bin/python
+#### Example
 
+```python
 # Create a list with the items 1, 2
 alist = [1, 2]
 print("Our list:", alist)
@@ -30,12 +30,12 @@ print("Our list:", alist)
 alist.append(5)
 print("Our list:", alist)
 
-# Appends all the elements in 'anotherlist' to 'alist'
+# Appends all the elements in an iterable to 'alist'
 anotherlist = [3, 4]
 alist.extend(anotherlist)
 print("Our list:", alist)
 
-# Inserts an item, x, at a given position, i, in a list (list.inser(i,x))
+# Inserts an item, x, at a given position, i, in a list (list.insert(i,x))
 alist.insert(1, 9)
 print("Our List:", alist)
 
@@ -49,6 +49,7 @@ alist.pop(1)
 print("Our List:", alist)
 
 # Return the index of the first item with value x in the list
+# Can take an option start and/or end index (list.index(x[, start[, end]]))
 print("Index:", alist.index(1))
 
 # Count the number of times an item, x, appears in the list
@@ -57,11 +58,39 @@ print("Number of occurrences", alist.count(1))
 # Reverses the items of the list, in place
 alist.reverse()
 print("Our list:", alist)
+
+# blist is a pointer to alist
+blist = alist
+# blist is a shallow copy of alist (doesn't 'shallow copy' recursively)
+blist = alist.copy()
+
+# remove all items from a list (equivalent to del alist[:] (see next section))
+print("Our list:", blist)
+blist.clear()
+print("Our list:", blist)
 ```
 
 As you might as noticed, methods that only modify the list have return value **None**. This is a design principle for all mutable data structures in Python.
 
+#### The del statement
 
+- We can use the **del** statement to remove an item from a list given its index.
+- The **del** statement differs from the **pop()** method because it doesn't return a value.
+- The **del** statement can also be used to remove **slices** of items from a list (including clearing the whole list).
+
+```python
+alist = [1, 2, 3, 4, 5, 6, 7, 8]
+print("Our list:", alist)
+
+del alist[1]
+print("Our list:", alist)
+
+del alist[0:3]
+print("Our list:", alist)
+
+del alist[:]
+print("Our list:", alist)
+```
 ## Tuples
 
 
