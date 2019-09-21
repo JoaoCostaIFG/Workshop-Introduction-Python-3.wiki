@@ -14,7 +14,7 @@ In Python, we have 4 standard data structures:
 - The **items** are indexed by an integer starting on 0.  
 - In Python, the **items** are also be indexed by a negative integer that starts in -1 on the last item of the **List**.  
 - **Lists** usually contain only **items** of the same type (this type can be **List** so we can have nested **Lists**).  
-- You can cast iterable objects to the **List** type using: `alist = list(iterable)`
+- You can cast iterable objects to the **List** type using: `alist = list(*iterable*)`
 
 <p align="center">
    <img src="http://www.nltk.org/images/string-slicing.png" alt="list indexing (Bird, Steven, Edward Loper and Ewan Klein (2009), Natural Language Processing with Python. O’Reilly Media Inc.)" width="auto" height="200px"/>
