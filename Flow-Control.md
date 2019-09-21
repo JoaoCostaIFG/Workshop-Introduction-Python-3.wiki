@@ -17,19 +17,19 @@ In Python, we have 3 flow control structures:
 #### If Cheat Table
 
 
-| Operator | Meaning                  |
-|:---------|-------------------------:|
-| ==       | equality test            |
-| !=       | inequality test          |
-| >        | greater than             |
-| <        | less than                |
-| >=       | greater than or equal to |
-| <=       | less than or equal to    |
-| and      | logical and              |
-| or       | logical or               |
-| not      | logical not              |
-| True     | logical true             |
-| False    | logical false            |
+| Operator | Meaning |
+|:-:|:-|
+| == | equality test |
+| != | inequality test |
+| > | greater than |
+| < | less than |
+| >= | greater than or equal to |
+| <= | less than or equal to |
+| and | logical and |
+| or | logical or |
+| not | logical not |
+| True | logical true |
+| False | logical false |
 
 Usually **If** structures are followed by an optional **Else** clause. The code inside the **Else** clause is only run if the condition in its corresponding **If** structure was **False**.
 
