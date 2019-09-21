@@ -1,24 +1,24 @@
 ### Variables and Data types - Concept ###
 
-**Variables** and **data types** are the building blocks of all programs.
+***Variables*** and ***data types*** are the building blocks of all programs.
 
 In order to better manipulate them two concepts must be taken into consideration:
 
-+ **State**: The current **status** of a data type.
++ **State**: The current *status* of a data type.
     True or False; 1, 2, 1000; 1.4, 1.2, etc ...
-+ **Mutation**: The process of altering the **state** of a data type.
++ **Mutation**: The process of altering the *state* of a data type.
 
 Then, we can define:
 
 + **Data type**: A way in which data can be arranged.
     When creating a new data type a "copy" of it is created
-    (an **object**) in memory.
-     Some are **mutable** (are sucseptible to change) where as others are **immutable**.
+    (an ***object***) in memory.
+     Some are ***mutable*** (are sucseptible to change) where as others are ***immutable***.
      Ex: boolean, integer, string, etc ...
 
 ### Data Types - Numbers ###
 
-In general there are two types of representing numbers: **integers** and **floats**.
+In general there are two types of representing numbers: ***integers*** and ***floats***.
 You can create these variables easily in the interpreter:
 
 ```python
@@ -28,17 +28,15 @@ b=4.0 # float
 
 We can use operators to transform variables:
 
-Name of Operation | Symbol of Operation
------------------ | -------------------
-Addition          |          +
-Subtraction       |          -
-Multiplication    |          *
-Division          |          /
-Integer Division  |          //
-Remainder         |          %
-Power             |          **
-
-Such as:
+*Name of Operation* | *Symbol of Operation*
+------------------- | ---------------------
+Addition            |          +
+Subtraction         |          -
+Multiplication      |          *
+Division            |          /
+Integer Division    |          //
+Remainder           |          %
+Power               |          **
 
 ```python
 3 + 1
@@ -57,20 +55,20 @@ a*=2  # same as a=a*2
 
 Some notes to take into account:
 
-+ When using operators between integers the result is an integer.
-+ When using operators between floats the result is a float.
-+ When using operators between floats and integers the result is a float.
++ When using operators between *integers* the result is an *integer*.
++ When using operators between *floats* the result is a *float*.
++ When using operators between *floats* and integers the result is a *float*.
 
   ```python
   print(3.0*2) # 6.0
   ```
 
 + Python takes operation priority into account
-   (parenthesis are the highest priority, then \**, etc...)
+   (parenthesis are the highest priority, then \*\*, etc...)
 
 ### Data Types - Booleans ###
 
-The **Boolean** type is used to store values for **True** or **False**.
+The ***boolean*** type is used to store values for ***True*** or ***False***.
 Some variables can be converted to boolean by using:
 
 ```python
@@ -93,7 +91,7 @@ True          | False
 
 ### Data Types - None ###
 
-The type None is assigned with the intent of tagging a variable
+The type ***None*** is assigned with the intent of tagging a variable
 as not containing any value. They are normally used in exceptions.
 
 ### Data Type Creation - Creation ###
@@ -102,11 +100,11 @@ As mentioned in the previous chapter, assigning a new variable can
 sometimes create new objects in memory.
 
 Think of a factory of integers. This factory bases its production on a
-specific model (a **class**, defined by python) which is
-used to build new replicas (**instances**).
+specific model (a ***class***, defined by python) which is
+used to build new replicas (***instances***).
 When python creates a new integer it asks for a new integer from the factory.
-As such, the new object is considered to be a new **instance** from the
-**class** integer.
+As such, the new object is considered to be a new ***instance*** from the
+***class*** integer.
 
 Actually, almost everything we use in python are objects (even print() or functions!).
 
@@ -114,7 +112,7 @@ This concept will help us understand better strings and string methods.
 
 ### Data Types - Strings ###
 
-The string data type stores text or a sequence of characters. We can define
+The ***string*** data type stores text or a sequence of characters. We can define
 them by surrounding text by ', " or """.
 
 ```python
@@ -139,7 +137,7 @@ print(a[::-1] # EEEI)
 
 ### Data Types - String Methods ###
 
-One particularity of strings is that they are **immutable**,
+One particularity of strings is that they are ***immutable***,
 and as such, cannot be changed.
 
 ```python
@@ -153,25 +151,25 @@ So as to make this process easier the str class has a
 selection of methods that take an input string and
 create a new object in memory (which is usually a modified version of that string).
 
-A method can be called using **str.method(__args__)**.
+A method can be called using ***str.method(__args__)***.
 Many methods require additional arguments and sometimes they have to be of
 a specific type. Some arguments are also optional. These are
 surrounded by brackets.
 
-The command **help(__method__)** can be used to see the official
+The command ***help(__method__)*** can be used to see the official
 documentation, which has information on how to use the method and what it does.
-The official documentation can also be accessed by this [**link**](https://docs.python.org/3/index.html).
+The official documentation can also be accessed by this [***link***](https://docs.python.org/3/index.html).
 
 The following list contains the most common string methods. All of their
 descriptions are either adapted or copied from the official python documentation.
 
-+ **str.capitalize()** - Makes first character upper case and the rest lower
++ ***str.capitalize()*** - Makes first character upper case and the rest lower
 
     ```python
     "ferNANdo caRVALho".capitalize() # Fernando carvalho
     ```
 
-+ **str.count(sub[, start[, end]])** - Return the number of non-overlapping
++ ***str.count(sub[, start[, end]])*** - Return the number of non-overlapping
   occurrences of substring sub in the range [start, end].
   Optional arguments start and end are interpreted as in slice notation.
 
@@ -180,14 +178,14 @@ descriptions are either adapted or copied from the official python documentation
   "ananas".count("an", 2) # 1
   ```
 
-+ **str.endswith(suffix)** - Returns True if the string ends with the specified
++ ***str.endswith(suffix)*** - Returns True if the string ends with the specified
     suffix. False otherwise.
 
    ```python
    "test.pdf".endswith("pdf") # True
    ```
 
-+ **str.find(sub[, start[, end]])** - Return the lowest index in the string where
++ ***str.find(sub[, start[, end]])*** - Return the lowest index in the string where
     substring sub is found within the slice s[start:end]. Optional arguments start
     and end are interpreted as in slice notation. Return -1 if sub is not found.
 
@@ -202,7 +200,7 @@ descriptions are either adapted or copied from the official python documentation
     "Nemo" in "Dory_Nemo" # True
     ```
 
-+ **str.isdigit()** - Return true if all characters in the string are digits
++ ***str.isdigit()*** - Return true if all characters in the string are digits
     and there is at least one character, false otherwise.
 
     ```python
@@ -210,7 +208,7 @@ descriptions are either adapted or copied from the official python documentation
     "123f".isdigit() # False
     ```
 
-+ **str.isupper** - Returns true only if all characters of the string are
++ ***str.isupper*** - Returns true only if all characters of the string are
     uppercased. False otherwise.
 
     ```python
@@ -218,7 +216,7 @@ descriptions are either adapted or copied from the official python documentation
     "QWeRTY_".isupper() # False
     ```
 
-+ **str.join(iter)** - Concatenates str between every member of iter.
++ ***str.join(iter)*** - Concatenates str between every member of iter.
 
     ```python
     ", ".join("123") # "1, 2, 3"
@@ -227,14 +225,14 @@ descriptions are either adapted or copied from the official python documentation
 
     Note: The last example is a list, which we will discuss later.
 
-+ **str.lower** - Return a copy of the string with all the cased characters
++ ***str.lower*** - Return a copy of the string with all the cased characters
     converted to lowercase.
 
     ```python
     "FeRNaNDo".lower() # "fernando"
     ```
 
-+ **str.replace(old, new[, count])** - Return a copy of the string with all
++ ***str.replace(old, new[, count])*** - Return a copy of the string with all
     occurrences of substring old replaced by new. If the optional argument
     count is given, only the first count occurrences are replaced.
 
@@ -243,7 +241,7 @@ descriptions are either adapted or copied from the official python documentation
     "IEEE".replace("E", "_", 2) # I__E
     ```
 
-+ **str.split** - Return a **list** of the words in the string, using sep
++ ***str.split*** - Return a **list** of the words in the string, using sep
     as the delimiter string. If maxsplit is given, at most maxsplit splits are done
 
     ```python
@@ -251,7 +249,7 @@ descriptions are either adapted or copied from the official python documentation
     "1,2,3".split(',', maxsplit=1) # ["1", "2,3"]
     ```
 
-+ **str.strip([chars])** - Returns a copy of a string with the leading and trailing
++ ***str.strip([chars])*** - Returns a copy of a string with the leading and trailing
     characters removed. The chars argument specifies which characters are
     to be removed from the begining and end of the string. Characters are
     removed from the leading end until reaching a string character that is
@@ -263,7 +261,7 @@ descriptions are either adapted or copied from the official python documentation
     "www,archlinux.org".strip("gw.or") # "archlinux"
     ```
 
-+ **format** - The format method is one of the most extensive formats in the
++ ***format*** - The format method is one of the most extensive formats in the
     str class. It is designed to help string output formatting. It formats
     strings that are identified with the {} (braces) placeholder. The
     place holders will then be replaced by the arguments given in format.
@@ -286,7 +284,7 @@ descriptions are either adapted or copied from the official python documentation
     information be sure to check [**the official documentation**](https://docs.python.org/3/library/string.html#formatstrings).
 
     These are the most commmon formatting modifiers:
-  + **align** - Specifies the alignment of the string. A __width__ can be give to
+  + **align** - Specifies the alignment of the string. A width can be give to
       define the minimum field width. If width isn't given, the field width will
       be determined by the content:
 
