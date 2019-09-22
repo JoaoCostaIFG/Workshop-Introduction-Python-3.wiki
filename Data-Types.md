@@ -1,7 +1,3 @@
----
-output: pdf_document
----
-
 ### Variables and Data types - Concept ###
 
 ***Variables*** and ***data types*** are the building blocks of all programs.

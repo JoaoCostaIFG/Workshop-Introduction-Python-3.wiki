@@ -1,6 +1,3 @@
----
-output: pdf_document
----
 ## Functions - Introduction ##
 Functions are essential in keeping code efficient and readable.
 
