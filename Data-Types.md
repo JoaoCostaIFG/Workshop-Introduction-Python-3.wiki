@@ -1,3 +1,7 @@
+---
+output: pdf_document
+---
+
 ### Variables and Data types - Concept ###
 
 ***Variables*** and ***data types*** are the building blocks of all programs.
@@ -46,21 +50,24 @@ a * 2
 10 % 2
 15.3 // 7.96
 3.4 % 1.2
-4**5
-4.0**0.5
-a=2e5 # same as a=2*10^5
+4 ** 5
+4.0 ** 0.5
+a = 2e5 # same as a=2*10^5
 a+=1  # same as a=a+1
 a*=2  # same as a=a*2
 ```
 
 Some notes to take into account:
 
-+ When using operators between *integers* the result is an *integer*.
++ When dividing two numbers the result is a *float*.
++ When using operators between *integers* the result is an *integer*
+    (except for division).
 + When using operators between *floats* the result is a *float*.
 + When using operators between *floats* and integers the result is a *float*.
 
   ```python
-  print(3.0*2) # 6.0
+  print(3.0 * 2) # 6.0
+  print(1 / 1) # 1.0
   ```
 
 + Python takes operation priority into account
@@ -119,6 +126,25 @@ them by surrounding text by ', " or """.
 a="this is a string"
 ```
 
+To define a quote inside a string, so as to not confuse the python interpreter,
+a escape sequence \" can be used.
+
+```python
+print("\"This is a quote\"")
+```
+
+List of the most common escape sequences.
+
+Escape Sequence | Output
+----------------|----------
+\\\\            | Backslash
+\\n             | Newline / Paragraph
+\\"             | Double quote
+\\'             | Single quote
+\\Uxxxx         | Unicode character
+\\o87           | Octal character
+\\xFA           | Hexadecimal character
+
 By convention, the indexing of the characters in a string starts at 0.  
 INSERT STRING IMG HERE  
 You can use indexing to:
@@ -133,6 +159,29 @@ a="IEEE"
 print(a[0])   # "I"
 print(a[-2]   # "E")
 print(a[::-1] # EEEI)
+```
+
+Indexing also allows the ***slicing*** of a string. When slicing, a new substring
+is always created. The starting and ending chars of that substring can be specified
+(at least one of them is required). A string can be sliced using the syntax ***str[start:end]***:
+
+```python
+my_str="A beautiful morning"
+my_substr=my_str[2:11]
+print(my_substr) # beautiful
+```
+
+Notice how the first integer refers to the character 'b' (inclusive) and 11
+corresponds to the whitespace after 'l' (exclusive).
+
+However, the use of two integers isn't obligatory.
+If a single integer is placed before the colon, a substring is created
+from the character of that integer to the end of the string.
+An integer after the colon creates a substring until the character of that integer.
+
+```python
+print("A beautiful morning"[12:]) # morning
+print("A beautiful morning"[:12]) # A beautiful
 ```
 
 ### Data Types - String Methods ###
@@ -264,7 +313,7 @@ descriptions are either adapted or copied from the official python documentation
 + ***format*** - The format method is one of the most extensive formats in the
     str class. It is designed to help string output formatting. It formats
     strings that are identified with the {} (braces) placeholder. The
-    place holders will then be replaced by the arguments given in format.
+    placeholders will then be replaced by the arguments given in format.
 
     ```python
     name="Fernando"
