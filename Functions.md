@@ -160,5 +160,5 @@ print((lambda p: 1000 * (1 + p / 100) ** (10)) (5)) #  1628.89
 
 #### Sections ####
 
-Previous: [Iterators](Iterators)
+Previous: [Iteration](Iteration)
 Next: [Comprehensions and Generators](Comprehensions-and-Generators)
