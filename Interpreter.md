@@ -3,7 +3,7 @@
 Python is an interpreted language (unlike C and C++ which are compiled). Another term would be a *scripting language*. While this does bring longer execution times than other languages (being 10 to 100 times slower than C), it allows for a faster development and has a wide array of modules from machine learning to statistics and asynchronous code (such as chat bots).
 
 ## REPL
-The REPL (Read Evaluate Print Loop) runs on a command line and can be called through "python". As the name suggests, it loops while awaiting for an input, interpreting it and printing its result. Unlike other python code, a print() may not be necessary for the interactive interpreter to output to standard out (the terminal in our case).
+The REPL (Read Evaluate Print Loop) runs on a command line and can be called through `python`. As the name suggests, it loops while awaiting for an input, interpreting it and printing its result. Unlike other python code, a print() may not be necessary for the interactive interpreter to output to standard out (the terminal in our case).
 
 Warning: As python is a language where tabs have meaning, extra spaces or tabs before the input will result in an error.
 ```
