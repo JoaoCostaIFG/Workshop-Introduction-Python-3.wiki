@@ -7,7 +7,7 @@ The REPL (Read Evaluate Print Loop) runs on a command line and can be called thr
 
 Warning: As python is a language where tabs have meaning, extra spaces or tabs before the input will result in an error.
 ```
-Python 3.7.4 (tags/v3.7.4:e09359112e, Jul  8 2019, 19:29:22) [MSC v.1916 32 bit (Intel)] on win32
+Python 3.7.4 (tags/v3.7.4:e09359112e, Jul  8 2019, 19:29:22) [MSC v.1916 64 bit (AMD64)] on win32
 Type "help", "copyright", "credits" or "license" for more information.
 >>> print("Hello World")
 Hello World
