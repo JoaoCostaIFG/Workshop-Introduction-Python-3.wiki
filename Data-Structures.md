@@ -236,7 +236,11 @@ ages[432.5] = "oops"
 print("Our dict:", ages)
 
 # The list() funtion will return a list of the keys in the dictionary in insertion order
-print("Our list:", list(ages))
+print("Our keys list:", list(ages))
+
+# The values() method will return an object of type dict_values
+# with a list of the values in the dictionary in insertion order
+print("Our values list:", list(ages.values()))
 
 # A dictionary is also an iterable (will be discussed in the iterable chapter)
 print("Carlos" in ages)
