@@ -76,7 +76,7 @@ Some variables can be converted to boolean by using:
 
 ```python
 bool("") # False
-bool("qwerty") # False
+bool("qwerty") # True
 ```
 
 In general, an object that is considered to be empty (Ex: "", [  ], 0)
