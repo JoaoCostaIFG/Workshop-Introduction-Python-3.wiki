@@ -92,7 +92,7 @@ True          | False
 0.01          | 0.0
 ---           | None
 
-### Data Types - None ###
+## None
 
 The type ***None*** is assigned with the intent of tagging a variable
 as not containing any value. They are normally used in exceptions.
