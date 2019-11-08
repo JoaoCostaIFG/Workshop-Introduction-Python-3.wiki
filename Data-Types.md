@@ -1,4 +1,4 @@
-### Variables and Data types - Concept ###
+## Variables and Data types - Concept
 
 ***Variables*** and ***data types*** are the building blocks of all programs.
 
@@ -16,7 +16,7 @@ Then, we can define:
      Some are ***mutable*** (are sucseptible to change) where as others are ***immutable***.
      Ex: boolean, integer, string, etc ...
 
-### Data Types - Numbers ###
+## Numbers
 
 In general there are two types of representing numbers: ***integers*** and ***floats***.
 You can create these variables easily in the interpreter:
@@ -69,7 +69,7 @@ Some notes to take into account:
 + Python takes operation priority into account
    (parenthesis are the highest priority, then \*\*, etc...)
 
-### Data Types - Booleans ###
+## Booleans
 
 The ***boolean*** type is used to store values for ***True*** or ***False***.
 Some variables can be converted to boolean by using:
@@ -97,7 +97,7 @@ True          | False
 The type ***None*** is assigned with the intent of tagging a variable
 as not containing any value. They are normally used in exceptions.
 
-### Data Type Creation - Creation ###
+## Data Type Creation
 
 As mentioned in the previous chapter, assigning a new variable can
 sometimes create new objects in memory.
@@ -113,7 +113,7 @@ Actually, almost everything we use in python are objects (even print() or functi
 
 This concept will help us understand better strings and string methods.
 
-### Data Types - Strings ###
+## Strings
 
 The ***string*** data type stores text or a sequence of characters. We can define
 them by surrounding text by ', " or """.
@@ -180,7 +180,7 @@ print("A beautiful morning"[12:]) # morning
 print("A beautiful morning"[:12]) # A beautiful
 ```
 
-### Data Types - String Methods ###
+## String Methods
 
 One particularity of strings is that they are ***immutable***,
 and as such, cannot be changed.
@@ -383,7 +383,7 @@ descriptions are either adapted or copied from the official python documentation
 
     ```
 
-#### Sections ####
+#### Sections
 
 Previous: [Variables](Variables)  
 Next: [Flow Control](Flow-Control)
