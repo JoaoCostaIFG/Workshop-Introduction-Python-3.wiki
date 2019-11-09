@@ -18,7 +18,7 @@
 
 ## Other Resources
 
-- Python Standard Library (3.7.4)
+- Python Standard Library (Latest 3.x version released)
   - [Website](https://docs.python.org/3/library/index.html)
   - [Download as a file](https://docs.python.org/3/download.html)
 
