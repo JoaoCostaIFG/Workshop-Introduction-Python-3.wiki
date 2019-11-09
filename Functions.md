@@ -1,4 +1,4 @@
-## Functions - Introduction ##
+## Introduction
 Functions are essential in keeping code efficient and readable.
 
 They usually are instructed to produce a ***return value*** from
@@ -117,7 +117,7 @@ Some very important notes to keep in mind:
     print(1000*(1+interest_rate/100)**(10))
  ```
 
-## Functions - Scope ##
+## Scope
 
 Variables can be in one of three places in which Python will look for,
 these places are called *scopes* (or *namespaces*):
@@ -148,7 +148,7 @@ Although we use global variables in this workshop, you should avoid using them
 whenever possible, as they diminish readability and lead to increased memory
 usage. Functions and classes can be a great way to avoid them.
 
-## Lambda Functions ##
+## Lambda Functions
 
 Lambda functions are anonymous expressions used to create small functions on-the-fly.
 Invoke them by using the keyword lambda, followed by its argument,
@@ -158,7 +158,7 @@ a colon and the function definition.
 print((lambda p: 1000 * (1 + p / 100) ** (10)) (5)) #  1628.89
 ```
 
-#### Sections ####
+#### Sections
 
 Previous: [Iteration](Iteration)
 Next: [Comprehensions and Generators](Comprehensions-and-Generators)
