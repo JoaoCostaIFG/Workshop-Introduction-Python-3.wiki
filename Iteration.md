@@ -48,6 +48,8 @@ A great advantage of iterators is they only do their job when it's actually need
 
  This means that you could, theoretically, deal with *infinitely* large data structures because the iterable would only care about an element at a time, saving both **memory** and **CPU time**.
 
+ ***Note:*** This topic will be explored further in the next chapter's [Generators](Comprehensions-and-Generators#why---generators?).
+
 ## Iterators are everywhere!
 
 There are a lot of handy functions in Python whose implementaion relies heavily on iteration, from which some of the more noticeable are:
@@ -91,6 +93,28 @@ for item in zip(list1, list2):
 
 ***Note:*** Lambda functions will be discussed on a later chapter
 
+## Standard Itertools Module
+
+This [module](https://docs.python.org/3/library/itertools.html) brings a wide array of tools to work with iteration, we advise you to give it a read in your spare time.  
+Some noteworthy methods:
+
+- `itertools.takewhile(predicate, iterable)`:  
+Takes elements from an iterable (or generator) while `predicate` is true.  
+Argument `predicate` can be a simple comparison or a lambda function, for example.
+
+- `itertools.chain(*iterables)`  
+Takes various iterable objects and returns an iterator that ties all objects together (given two lists, it would return an iterator that once list1 is over, iteratres through list2).
+
+- `itertools.cycle(iterable)`  
+Returns an iterator that cycles through all elements of iterable infinitely (once it reaches the end of the iterable, it goes right back to the beginning).
+
+- `itertools.combinations(iterable, r)` & `itertools.permutations(iterable, r=None)`  
+Returns all combinations/permutations of size r from the iterable's elements.  
+If r is not specified in permutations, it defaults to the size of the iterable.
+
+- `itertools.repeat(object[, times])`  
+Returns the same object infinitely, or *times* times, if it was specified.
+
 ## Under the hood
 
 ***Note:*** This topic may be confusing for begginners of the language, but can provide an invaluable look into how Python magically handles iteration and for loops for you. Read at your own discretion.
@@ -108,7 +132,8 @@ print(iter(astring))  # <str_iterator object at 0x02C02970>
 ```
 ***Note:*** 0x02C02270 represents the memory address where the list_iterator object was stored during our test run.
 
-You can advance through the data stream of an iterator by calling the built-in function `next()`, which returns **successive items** from the **data stream**. When all the data is read from the stream, the iterator is gone. If you were to call the function `next()` again, python would raise a `StopIteration` exception (exceptions are not covered in this workshop).
+You can advance through the data stream of an iterator by calling the built-in function `next()`, which returns **successive items** from the **data stream**. When all the data is read from the stream, the iterator is gone. If you were to call the function `next()` again, python would raise a `StopIteration` exception (exceptions are not covered in this workshop).  
+As such, in order to iterate through an object, Python requires the definition of both `__iter__` and `__next__` for that object.
 
 Here's how Python ***iterates through any iterable*** under the hood (as such it cannot use a for loop, because this is its own implementaion):
 
