@@ -1,4 +1,4 @@
-# Contents:
+# Contents
 [Home](Home)
 1. [Interpreter](Interpreter)
 2. [Variables](Variables)
