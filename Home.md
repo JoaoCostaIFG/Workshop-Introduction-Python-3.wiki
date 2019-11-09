@@ -21,8 +21,3 @@
 - Python Standard Library (Latest 3.x version released)
   - [Website](https://docs.python.org/3/library/index.html)
   - [Download as a file](https://docs.python.org/3/download.html)
-
-
-# History
-
-Created in ???? by ????.
