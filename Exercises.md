@@ -86,7 +86,8 @@ Write Python code that will print the anagrams (words made from the same letters
 ```
 input:
 	Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-	Vestibulum venenatis gravida orci vel pellentesque. Nunc sodales quis felis ac gravida.
+	Vestibulum venenatis gravida orci vel pellentesque.
+	Nunc sodales quis felis ac gravida.
 	Maecenas iaculisaliquam mauris, eu hendrerit dui mattis nec.
 output:
 	//TODO
