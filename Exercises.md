@@ -82,8 +82,8 @@ output:
 ```
 
 # 7 - Anagrams
-Write Python code that will print the anagrams (words made from the same letters) of a given word from a given sentence.
-Note: you can assume that all words on the sentence given are separated by a single space character and that there are only letters and numbers in the sentence.
+Write Python code that will print the anagrams (words made from the same letters) of a given word from a given sentence.  
+Note: you can assume that all words on the sentence given are separated by a single space character and that there are only letters and numbers in the sentence.  
 ```
 input:
 	lve
