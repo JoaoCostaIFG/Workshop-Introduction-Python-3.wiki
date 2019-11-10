@@ -21,3 +21,7 @@
 - Python Standard Library (Latest 3.x version released)
   - [Website](https://docs.python.org/3/library/index.html)
   - [Download as a file](https://docs.python.org/3/download.html)
+
+## Presentation
+
+Our presentation was built using remark, and you can open it [here](https://tiagodusilva.github.io/Workshop-Introduction-Python-3/)
