@@ -89,6 +89,6 @@ input:
 	lVe
 	lorem ipsum dolor sit amet consectetur adipiscing elit vestibulum orci veL pellentesque nunc sodales Elv quis felis ac gravida
 output:
-	vel
-	elv
+	veL
+	Elv
 ```
