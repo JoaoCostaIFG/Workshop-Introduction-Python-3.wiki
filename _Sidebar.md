@@ -22,3 +22,6 @@
     - [Lambda Functions](Functions#lambda-functions)
 8. [Comprehensions and Generators](Comprehensions-and-Generators)
 9. [Modules](Modules)
+
+[Exercises](Exercises)  
+[Solutions](Solutions)
