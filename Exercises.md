@@ -82,14 +82,13 @@ output:
 ```
 
 # 7 - Anagrams
-Write Python code that will print the anagrams (words made from the same letters) of a given word from a given paragraph of text.  
+Write Python code that will print the anagrams (words made from the same letters) of a given word from a given sentence.
+Note: you can assume that all words on the sentence given are separated by a single space character and that there are only letters and numbers in the sentence.
 ```
 input:
 	lve
-	Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-	Vestibulum venenatis gravida orci vel pellentesque.
-	Nunc sodales elv quis felis ac gravida.
-	Maecenas iaculisaliquam mauris, eu hendrerit dui mattis nec.
+	lorem ipsum dolor sit amet consectetur adipiscing elit vestibulum orci vel pellentesque nunc sodales elv quis felis ac gravida
 output:
-	//TODO
+	vel
+	elv
 ```
