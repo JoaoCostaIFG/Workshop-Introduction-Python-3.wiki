@@ -68,9 +68,7 @@ input:
 output:
 	Tiago 22.6
 ```
-b) Now try using the built-in "sorted" function to sort your list in ascending order, considering only the floats, before printing the last element of the list. For this, you'll need to define a comparison function that takes 2 tuples as arguments and returns:  
-- true if the float of the second tuple is greater than or equal to the float of the first tuple.
-- false otherwise.
+b) Now try using the built-in "sorted" function to sort your list in descending order, considering only the floats, before printing the last element of the list. For this, you'll need to define a comparison function that takes a tuples as an argument and returns a value to be used for the sort (in this case, return the float value from the tuple).
 ```
 input:
 	3
@@ -78,7 +76,7 @@ input:
 	Cucs 912.4
 	Tiago 22.6
 output:
-	Cucs 912.4
+	Joao 21.3
 ```
 
 # 7 - Anagrams
