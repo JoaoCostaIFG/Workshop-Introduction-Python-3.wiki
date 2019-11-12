@@ -16,6 +16,10 @@
 1. [Exercises](Exercises)
 1. [Solutions](Solutions)
 
+## Presentation
+
+Our presentation was built using remark, and you can open it [here](https://tiagodusilva.github.io/Workshop-Introduction-Python-3/)
+
 ## Recommended IDEs
 - [Spyder/Anaconda](https://www.anaconda.com/distribution/): Installs python and various modules for you, recommended for an easier setup.
 - [VS Code](https://code.visualstudio.com/Download): Requires the manual installation of the [most recent version of Python 3](https://www.python.org/downloads/). Please refer to [Python in VS Code](https://code.visualstudio.com/docs/languages/python) for more detailed instructions. We recommend the Code Runner extension (present on the website listed above).
@@ -27,6 +31,8 @@
   - [Website](https://docs.python.org/3/library/index.html)
   - [Download as a file](https://docs.python.org/3/download.html)
 
-## Presentation
+## Authors
 
-Our presentation was built using remark, and you can open it [here](https://tiagodusilva.github.io/Workshop-Introduction-Python-3/)
+- João Costa (@joaocostaifg)
+- João Lucas (@joaolucasmartins)
+- Tiago Silva (@tiagodusilva)
