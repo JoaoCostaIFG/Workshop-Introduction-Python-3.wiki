@@ -138,19 +138,18 @@ As such, in order to iterate through an object, Python requires the definition o
 Here's how Python ***iterates through any iterable*** under the hood (as such it cannot use a for loop, because this is its own implementaion):
 
 ```python
-def iterate(any_iterable, function_call):
-    iterator = iter(any_iterable)
+def iterate(any_iterator, function_call):
     continue_iterating = True
     while continue_iterating:
         try:
-            item = next(iterator)
+            item = next(any_iterator)
         except StopIteration:
             continue_iterating = False
         else:
             function_call(item)
 
 alist = ["a", "b", "c", "d"]
-iterate(alist, print)
+iterate(iter(alist), print)
 ```
 
 #### Sections
