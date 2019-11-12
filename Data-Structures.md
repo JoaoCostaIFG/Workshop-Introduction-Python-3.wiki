@@ -17,7 +17,7 @@ In Python, we have 4 standard data structures:
 - You can cast iterable objects to the **List** type using: `alist = list(iterable)`
 
 <p align="center">
-   <img src="http://www.nltk.org/images/string-slicing.png" alt="list indexing (Bird, Steven, Edward Loper and Ewan Klein (2009), Natural Language Processing with Python. O’Reilly Media Inc.)" width="auto" height="200px"/>
+   <img src="images/slicing.png" alt="List indexing (Bird, Steven, Edward Loper and Ewan Klein (2009), Natural Language Processing with Python. O’Reilly Media Inc.)" width="auto" height="200px"/>
 </p>
 
 #### Example
@@ -64,14 +64,18 @@ print("Our list:", alist)
 blist = alist
 # blist is a shallow copy of alist (doesn't 'shallow copy' recursively)
 blist = alist.copy()
+# blist is a deep copy of alist (copies recursively)
+from copy import deepcopy
+blist = deepcopy(alist)
 
 # remove all items from a list (equivalent to del alist[:] (see next section))
 print("Our list:", blist)
 blist.clear()
 print("Our list:", blist)
 ```
+In a shallow copy, it would not copy the inner data structures (only a reference), in a deep copy it would copy the data structure.
 
-As you might as noticed, **Strings** and **Lists** have many common properties, like indexing and slicing operations. The are both examples of sequence data types.  
+As you might have noticed, **Strings** and **Lists** have many common properties, like indexing and slicing operations. They are both examples of sequence data types.  
 Methods that only modify the **List** have return value **None**. This is a design principle for all **mutable** data structures in **Python**.  
 
 #### The del statement
@@ -104,14 +108,14 @@ print("Our list:", alist)
 - The indexing starts at 0.  
 - **Tuples** can, and usually, contain elements of any type and of different types (heterogeneous elements).  
 - **Tuples** can be nested.  
-- If a **Tuple** contains an **mutable** object, we can still change the objects value which in turn 'change' the **Tuple**.  
+- If a **Tuple** contains an **mutable** object, we can still change the objects value which in turn 'changes' the **Tuple**.  
 - It is not possible to assign to any of the individual items of a tuple. The assignment is made during the declaration of the **Tuple**.  
 - You can cast iterable objects to the **Tuple** type using: `atuple = tuple(iterable)`
+- The paratheses are not mandatory in most declarations but we recommend their use either way
 
 #### Example
 
 ```python
-# The paratheses are not mandatory in most declarations but we recommend their use either way
 atuple = (1, 2, 'hey', 4.2, 0)
 
 # Print the whole tuple
@@ -127,7 +131,7 @@ print("Our nested tuple:", btuple)
 # Since tuples are immutable, this next commented line results in an error
 # atuple[1] = 3
 
-# But they can contain mutable objects
+# But you can alter a mutable object inside the tuple
 alist = [1, 2, 3]
 ctuple = (alist, 4, 5)
 print("Our ctuple:", ctuple)
@@ -213,13 +217,13 @@ print("Letters in x or y but not in both:", x ^ y)
 
 ## Dictionaries
 
-**Dictionaries** are the last standard data structure we're gonna talk about in **Python**. It's usual for this to be called 'associative memories' or 'associative arrays' in other languages.  
+**Dictionaries** are the last standard data structure we're gonna talk about in **Python**. It's usual for these to be called 'associative memories' or 'associative arrays' in other languages.  
 The biggest difference between a sequence data type, like **[Lists](#lists)** or **[Tuples](#tuples)**, which are indexed by a range of integers, and **Dictionaries** is that Dictionaries are indexed by **keys**.  
 - **Keys** can be of any **immutable** type. **Strings** and **numbers** can always be keys.  
 - **[Tuples](#tuples)** can be used as **keys** if they only contain strings, numbers or **[Tuples](#tuples)**. If a **[Tuples](#tuples)** contains any mutable object, either directly or indirectly, it can't be used as a **key**.  
 
 **Dictionaries** store **key:value** pairs. We can't have duplicated **keys** but we can have 2 different **keys** associated with the same **value**.  
-**Dictionaries** can be declared using {} or using the dict() function (by casting a nest iterable).  
+**Dictionaries** can be declared using {} or using the dict() function (by casting a nested iterable).  
 
 ```python
 # Examples a dictionary declaration that associates names with age
@@ -245,7 +249,7 @@ print("Our values list:", list(ages.values()))
 # A dictionary is also an iterable (will be discussed in the iterable chapter)
 print("Carlos" in ages)
 
-# The next commented line results in an order because we can't access non-existant keys
+# The next commented line results in an error because we can't access non-existant keys
 # print(ages["123"])
 
 # If we store a key that's already in use, the previous value of that key is dropped

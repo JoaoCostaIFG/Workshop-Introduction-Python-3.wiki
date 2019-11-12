@@ -40,29 +40,28 @@ list(item for item in iterable) # Notice the cast to list
 
 ### Why Generators?
 
-Just like *iterators*, generators are also ***lazy***, as they will *generate* the next element when asked to, instead of storing all of them to memory.  
+Just like *iterators*, generators are also ***lazy***, as they will *generate* the next element when asked to, instead of storing them all in memory.  
 Their major advantage in comparison to iterators, is that the code required to create a generator is **significantly** more reduced and readable.
 
-To create a generator, you can simply create a function, but instead of using a ***return*** statement, you use multiple calls of the ***yield*** statement.  
+To create a generator, you can simply create a function, but instead of using a ***return*** statement, you call the ***yield*** statement.  
 For an example of this behaviour, we implemented a minimalist version of the `range()` object:
 ```py
-def function_range(start, end, step=1):
-    i = start
-    result = []
+def list_range(start, end, step=1):
+    i, result = start, []
     while (i < end):
         result += i
         i += step
     return result
 
-def list_range(start, end, step=1):
+def generator_range(start, end, step=1):
     i = start
     while (i < end):
         yield i
         i += step
 
 print(list_range(0, 10, 2))
-print(false_range(0, 10, 2))
-print(list(false_range(0, 10, 2)))
+print(generator_range(0, 10, 2))
+print(list(generator_range(0, 10, 2)))
 
 # [0, 2, 4, 6, 8]
 # <generator object false_range at 0x012F0CF0>

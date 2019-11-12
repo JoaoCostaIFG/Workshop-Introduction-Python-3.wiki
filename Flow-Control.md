@@ -110,6 +110,8 @@ The **For** loop makes heavy use of the **range** object.
 - The **step** parameter is optional and by default is 1.
 - We can also create **range** objects with only 1 parameter: `range(3)`. These are the same as: `range(0, 3)`.
 
+Another structure of a **For** loop will be presented in [Iteration](Iteration).
+
 #### Example
 ```python
 number = 123

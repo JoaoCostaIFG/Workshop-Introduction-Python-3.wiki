@@ -142,12 +142,16 @@ Escape Sequence | Output
 \\xFA           | Hexadecimal character
 
 By convention, the indexing of the characters in a string starts at 0.  
-INSERT STRING IMG HERE  
+
+<p align="center">
+   <img src="images/slicing.png" alt="List indexing (Bird, Steven, Edward Loper and Ewan Klein (2009), Natural Language Processing with Python. O’Reilly Media Inc.)" width="auto" height="200px"/>
+</p>
+
 You can use indexing to:
 
 + Access the nth character of a string using __**str[n]**__.
 + Retrieve the last character of a string by __**str[-1]**__.
-+ Access the nth last character with __**str[-n]**__..
++ Access the nth last character with __**str[-n]**__.
 + Inverse the string with __**str[::-1]**__.
 
 ```python
@@ -270,7 +274,7 @@ descriptions are either adapted or copied from the official python documentation
 
     Note: The last example is a list, which we will discuss later.
 
-+ ***str.lower*** - Return a copy of the string with all the cased characters
++ ***str.lower()*** - Return a copy of the string with all the cased characters
     converted to lowercase.
 
     ```python
@@ -286,7 +290,7 @@ descriptions are either adapted or copied from the official python documentation
     "IEEE".replace("E", "_", 2) # I__E
     ```
 
-+ ***str.split*** - Return a **list** of the words in the string, using sep
++ ***str.split()*** - Return a **list** of the words in the string, using sep
     as the delimiter string. If maxsplit is given, at most maxsplit splits are done
 
     ```python
@@ -306,7 +310,9 @@ descriptions are either adapted or copied from the official python documentation
     "www,archlinux.org".strip("gw.or") # "archlinux"
     ```
 
-+ ***format*** - The format method is one of the most extensive formats in the
+## String Format
+
+The ***format*** method is one of the most extensive formats in the
     str class. It is designed to help string output formatting. It formats
     strings that are identified with the {} (braces) placeholder. The
     placeholders will then be replaced by the arguments given in format.
